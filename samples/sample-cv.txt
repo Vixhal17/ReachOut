@@ -1,0 +1,24 @@
+Aarav Sharma
+Bengaluru, Karnataka | aarav.sharma.demo@example.com
+
+EDUCATION
+Indian Institute of Technology Madras (IIT Madras)
+B.Tech in Computer Science and Engineering (2022 - 2026)
+
+EXPERIENCE
+Software Engineering Intern, Ather Energy (May 2025 - Jul 2025)
+- Built real-time telemetry dashboards in React, TypeScript, and Next.js for battery diagnostics.
+- Reduced API latency by 35% using PostgreSQL indexing and Node.js caching.
+
+Backend Engineering Intern, Freshworks (May 2024 - Jul 2024)
+- Developed internal developer tools and GraphQL microservices in Python and TypeScript.
+- Automated SOC 2 audit evidence collection scripts.
+
+SKILLS
+TypeScript, React, Next.js, Node.js, Python, GraphQL, PostgreSQL, Docker, Tailwind CSS, LLMs
+
+INTERESTS
+AI Agents, Developer Tools, EVs, Sovereign AI, SaaS
+
+TARGET ROLES
+Founding Engineer Intern, Software Engineering Intern, Full-Stack Engineer Intern

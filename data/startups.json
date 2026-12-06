@@ -1,0 +1,1153 @@
+[
+  {
+    "company": "Sarvam AI",
+    "website": "https://www.sarvam.ai",
+    "domain": "sarvam.ai",
+    "sector": "AI / Sovereign LLMs",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "one_line": "Full-stack sovereign generative AI and speech models tailored for Indian languages.",
+    "why_interesting": "Founded by AI4Bharat and Aadhaar veterans building foundational Indian-language LLMs and voice systems from the ground up.",
+    "founders": [
+      {
+        "name": "Vivek Raghavan",
+        "role": "Co-founder",
+        "college": null,
+        "previous_companies": ["UIDAI", "AI4Bharat"],
+        "profile_url": "https://www.sarvam.ai",
+        "source_url": "https://en.wikipedia.org/wiki/Sarvam_AI"
+      },
+      {
+        "name": "Pratyush Kumar",
+        "role": "Co-founder",
+        "college": "IIT Madras",
+        "previous_companies": ["AI4Bharat"],
+        "profile_url": "https://www.sarvam.ai",
+        "source_url": "https://en.wikipedia.org/wiki/Sarvam_AI"
+      }
+    ],
+    "sources": [
+      "https://www.sarvam.ai",
+      "https://en.wikipedia.org/wiki/Sarvam_AI"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Neysa",
+    "website": "https://www.neysa.ai",
+    "domain": "neysa.ai",
+    "sector": "AI Cloud / Infrastructure",
+    "stage": "Growth",
+    "city": "Mumbai",
+    "one_line": "AI acceleration cloud and PaaS deploying sovereign GPU infrastructure and observability.",
+    "why_interesting": "Led by Netmagic's founder to build India's large-scale GPU cloud and AI infrastructure stack.",
+    "founders": [
+      {
+        "name": "Sharad Sanghi",
+        "role": "Co-founder & CEO",
+        "college": "IIT Bombay",
+        "previous_companies": ["Netmagic Solutions", "NTT Communications"],
+        "profile_url": "https://www.neysa.ai",
+        "source_url": "https://www.neysa.ai"
+      },
+      {
+        "name": "Anindya Das",
+        "role": "Co-founder & CTO",
+        "college": null,
+        "previous_companies": [],
+        "profile_url": "https://www.neysa.ai",
+        "source_url": "https://www.neysa.ai"
+      }
+    ],
+    "sources": [
+      "https://www.neysa.ai"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Exponent Energy",
+    "website": "https://www.exponent.energy",
+    "domain": "exponent.energy",
+    "sector": "EV / DeepTech",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "one_line": "15-minute rapid-charging battery packs and charging stations for commercial EVs.",
+    "why_interesting": "Ex-Ather Energy product and hardware leaders solving EV fast-charging physics and thermal management.",
+    "founders": [
+      {
+        "name": "Arun Vinayak",
+        "role": "Co-founder & CEO",
+        "college": "IIT Madras",
+        "previous_companies": ["Ather Energy"],
+        "profile_url": null,
+        "source_url": "https://www.exponent.energy"
+      },
+      {
+        "name": "Sanjay Byalal",
+        "role": "Co-founder",
+        "college": "IIT Madras",
+        "previous_companies": ["Ather Energy"],
+        "profile_url": null,
+        "source_url": "https://www.exponent.energy"
+      }
+    ],
+    "sources": [
+      "https://www.exponent.energy"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Zepto",
+    "website": "https://www.zeptonow.com",
+    "domain": "zeptonow.com",
+    "sector": "Quick Commerce / Logistics",
+    "stage": "Late Stage",
+    "city": "Bengaluru",
+    "one_line": "10-minute grocery and essentials delivery powered by hyperlocal dark stores.",
+    "why_interesting": "High-throughput logistics, real-time inventory, and consumer systems operating at massive urban scale.",
+    "founders": [
+      {
+        "name": "Aadit Palicha",
+        "role": "Co-founder & CEO",
+        "college": "Stanford University",
+        "previous_companies": ["KiranaKart"],
+        "profile_url": null,
+        "source_url": "https://en.wikipedia.org/wiki/Zepto_(company)"
+      },
+      {
+        "name": "Kaivalya Vohra",
+        "role": "Co-founder & CTO",
+        "college": "Stanford University",
+        "previous_companies": ["KiranaKart"],
+        "profile_url": null,
+        "source_url": "https://en.wikipedia.org/wiki/Zepto_(company)"
+      }
+    ],
+    "sources": [
+      "https://www.zeptonow.com",
+      "https://en.wikipedia.org/wiki/Zepto_(company)"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Composio",
+    "website": "https://composio.dev",
+    "domain": "composio.dev",
+    "sector": "AI / Developer Tools",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "one_line": "Tool execution, authentication, and integration infrastructure for AI agents.",
+    "why_interesting": "Developer-first agentic infrastructure processing hundreds of millions of tool calls with strong engineering DNA.",
+    "founders": [
+      {
+        "name": "Soham Ganatra",
+        "role": "Co-founder & CEO",
+        "college": "IIT Bombay",
+        "previous_companies": [],
+        "profile_url": null,
+        "source_url": "https://composio.dev"
+      },
+      {
+        "name": "Karan Vaidya",
+        "role": "Co-founder & CTO",
+        "college": "IIT Bombay",
+        "previous_companies": [],
+        "profile_url": null,
+        "source_url": "https://composio.dev"
+      }
+    ],
+    "sources": [
+      "https://composio.dev"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Sprinto",
+    "website": "https://sprinto.com",
+    "domain": "sprinto.com",
+    "sector": "SaaS / Security Compliance",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "one_line": "Automated security compliance and risk management platform for cloud companies.",
+    "why_interesting": "Repeat founders who bootstrapped and exited Recruiterbox before scaling a global compliance SaaS from Bengaluru.",
+    "founders": [
+      {
+        "name": "Girish Redekar",
+        "role": "Co-founder & CEO",
+        "college": "IIT Madras",
+        "previous_companies": ["Recruiterbox"],
+        "profile_url": null,
+        "source_url": "https://sprinto.com"
+      },
+      {
+        "name": "Raghuveer Kancherla",
+        "role": "Co-founder & COO",
+        "college": "IIT Madras",
+        "previous_companies": ["Recruiterbox"],
+        "profile_url": null,
+        "source_url": "https://sprinto.com"
+      }
+    ],
+    "sources": [
+      "https://sprinto.com"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Pixxel",
+    "website": "https://www.pixxel.space",
+    "domain": "pixxel.space",
+    "sector": "SpaceTech / Earth Observation",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "one_line": "High-resolution hyperspectral imaging satellites and planetary health analytics.",
+    "why_interesting": "Started out of BITS Pilani dorms, now building and launching hyperspectral satellites and geospatial data pipelines.",
+    "founders": [
+      {
+        "name": "Awais Ahmed",
+        "role": "Co-founder & CEO",
+        "college": "BITS Pilani",
+        "previous_companies": ["Hyperloop India"],
+        "profile_url": null,
+        "source_url": "https://en.wikipedia.org/wiki/Pixxel"
+      },
+      {
+        "name": "Kshitij Khandelwal",
+        "role": "Co-founder & CTO",
+        "college": "BITS Pilani",
+        "previous_companies": ["Hyperloop India"],
+        "profile_url": "https://kshitijkhandelwal.com",
+        "source_url": "https://en.wikipedia.org/wiki/Pixxel"
+      }
+    ],
+    "sources": [
+      "https://www.pixxel.space",
+      "https://en.wikipedia.org/wiki/Pixxel"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Agnikul Cosmos",
+    "website": "https://agnikul.in",
+    "domain": "agnikul.in",
+    "sector": "SpaceTech / Aerospace",
+    "stage": "Series B",
+    "city": "Chennai",
+    "one_line": "Customizable small-lift launch vehicles powered by single-piece 3D-printed rocket engines.",
+    "why_interesting": "Incubated at IIT Madras Research Park; successfully launched Agnibaan SOrTeD from its own private launchpad.",
+    "founders": [
+      {
+        "name": "Srinath Ravichandran",
+        "role": "Co-founder & CEO",
+        "college": null,
+        "previous_companies": [],
+        "profile_url": null,
+        "source_url": "https://en.wikipedia.org/wiki/Agnikul_Cosmos"
+      },
+      {
+        "name": "Moin SPM",
+        "role": "Co-founder & COO",
+        "college": null,
+        "previous_companies": [],
+        "profile_url": null,
+        "source_url": "https://en.wikipedia.org/wiki/Agnikul_Cosmos"
+      }
+    ],
+    "sources": [
+      "https://agnikul.in",
+      "https://en.wikipedia.org/wiki/Agnikul_Cosmos"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Atomicwork",
+    "website": "https://www.atomicwork.com",
+    "domain": "atomicwork.com",
+    "sector": "Enterprise AI / SaaS",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "one_line": "AI-native IT and enterprise service management embedded inside Slack and Microsoft Teams.",
+    "why_interesting": "Built by founding-team Freshworks and Nutanix veterans reimagining enterprise workflows with agentic AI.",
+    "founders": [
+      {
+        "name": "Vijay Rayapati",
+        "role": "Co-founder & CEO",
+        "college": null,
+        "previous_companies": ["Minjar", "Nutanix"],
+        "profile_url": null,
+        "source_url": "https://www.atomicwork.com"
+      },
+      {
+        "name": "Kiran Darisi",
+        "role": "Co-founder & CTO",
+        "college": null,
+        "previous_companies": ["Freshworks"],
+        "profile_url": null,
+        "source_url": "https://www.atomicwork.com"
+      },
+      {
+        "name": "Parsuram Vijayasankar",
+        "role": "Co-founder & Chief Designer",
+        "college": null,
+        "previous_companies": ["Freshworks"],
+        "profile_url": null,
+        "source_url": "https://www.atomicwork.com"
+      }
+    ],
+    "sources": [
+      "https://www.atomicwork.com"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Hasura",
+    "website": "https://hasura.io",
+    "domain": "hasura.io",
+    "sector": "Developer Tools / Data APIs",
+    "stage": "Series C",
+    "city": "Bengaluru",
+    "one_line": "Instant GraphQL and federated data access APIs over enterprise databases and services.",
+    "why_interesting": "Deep systems and compiler-grade engineering rooted in Bengaluru with massive open-source adoption.",
+    "founders": [
+      {
+        "name": "Tanmai Gopal",
+        "role": "Co-founder & CEO",
+        "college": "IIT Madras",
+        "previous_companies": [],
+        "profile_url": null,
+        "source_url": "https://hasura.io"
+      },
+      {
+        "name": "Rajoshi Ghosh",
+        "role": "Co-founder & COO",
+        "college": null,
+        "previous_companies": [],
+        "profile_url": null,
+        "source_url": "https://hasura.io"
+      }
+    ],
+    "sources": [
+      "https://hasura.io"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Gnani.ai",
+    "website": "https://www.gnani.ai",
+    "domain": "gnani.ai",
+    "sector": "AI / Voice & Speech",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "one_line": "Enterprise voice-first generative and agentic AI with sovereign Indic speech models.",
+    "why_interesting": "Building Vachana STT and Inya VoiceOS under the IndiaAI Mission with Samsung Ventures and Aavishkaar Capital backing.",
+    "founders": [
+      {
+        "name": "Ganesh Gopalan",
+        "role": "Co-founder & CEO",
+        "college": "ISB",
+        "previous_companies": ["Texas Instruments"],
+        "profile_url": null,
+        "source_url": "https://www.gnani.ai"
+      },
+      {
+        "name": "Ananth Nagaraj",
+        "role": "Co-founder & CTO",
+        "college": null,
+        "previous_companies": ["Texas Instruments", "300 Feet Eco Solutions"],
+        "profile_url": null,
+        "source_url": "https://www.gnani.ai"
+      }
+    ],
+    "sources": [
+      "https://www.gnani.ai"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Soket AI Labs",
+    "website": "https://soket.ai",
+    "domain": "soket.ai",
+    "sector": "AI / Foundation Models",
+    "stage": "Seed",
+    "city": "Gurugram",
+    "one_line": "Open-weights multilingual foundation models (Project EKA) for Indian languages and agentic workflows.",
+    "why_interesting": "Backed by the IndiaAI Mission ($27M seed including GPU compute) to train EKA-1 from scratch.",
+    "founders": [
+      {
+        "name": "Abhishek Upperwal",
+        "role": "Founder & CEO",
+        "college": "IISc Bangalore",
+        "previous_companies": ["India Smart Cities Mission"],
+        "profile_url": null,
+        "source_url": "https://soket.ai"
+      }
+    ],
+    "sources": [
+      "https://soket.ai"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Krutrim",
+    "website": "https://www.olakrutrim.com",
+    "domain": "olakrutrim.com",
+    "sector": "AI / Cloud Infrastructure",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "one_line": "Enterprise AI cloud services, GPU compute infrastructure, and Indic AI models.",
+    "why_interesting": "India's first AI unicorn scaling enterprise GPU cloud infrastructure and Indic AI workloads.",
+    "founders": [
+      {
+        "name": "Bhavish Aggarwal",
+        "role": "Founder",
+        "college": "IIT Bombay",
+        "previous_companies": ["Ola", "Ola Electric"],
+        "profile_url": null,
+        "source_url": "https://www.olakrutrim.com"
+      }
+    ],
+    "sources": [
+      "https://www.olakrutrim.com"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Juspay",
+    "website": "https://juspay.in",
+    "domain": "juspay.in",
+    "sector": "Fintech / Payments Infrastructure",
+    "stage": "Series D",
+    "city": "Bengaluru",
+    "one_line": "Payments orchestration, UPI infrastructure, and open-source Hyperswitch stack for global merchants.",
+    "why_interesting": "Deep functional-programming engineering culture powering India's largest UPI and checkout rails.",
+    "founders": [
+      {
+        "name": "Vimal Kumar",
+        "role": "Co-founder & CEO",
+        "college": "College of Engineering, Guindy",
+        "previous_companies": ["Amazon", "BankBazaar"],
+        "profile_url": null,
+        "source_url": "https://juspay.in"
+      },
+      {
+        "name": "Sheetal Lalwani",
+        "role": "Co-founder & COO",
+        "college": "Purdue University",
+        "previous_companies": ["Bloomberg"],
+        "profile_url": null,
+        "source_url": "https://juspay.in"
+      }
+    ],
+    "sources": [
+      "https://juspay.in"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Setu",
+    "website": "https://setu.co",
+    "domain": "setu.co",
+    "sector": "Fintech / API Infrastructure",
+    "stage": "Acquired",
+    "city": "Bengaluru",
+    "one_line": "Fintech API infrastructure for UPI, BBPS, Account Aggregator, and embedded banking.",
+    "why_interesting": "Founded by India Stack and iSPIRT veterans to turn complex financial rails into developer-friendly APIs.",
+    "founders": [
+      {
+        "name": "Sahil Kini",
+        "role": "Co-founder & CEO",
+        "college": "IIT Madras",
+        "previous_companies": ["McKinsey", "Aspada Investments", "Magnet Works"],
+        "profile_url": null,
+        "source_url": "https://setu.co"
+      },
+      {
+        "name": "Nikhil Kumar",
+        "role": "Co-founder",
+        "college": "VIT",
+        "previous_companies": ["Tally", "Intuit", "Exotel", "Voyce"],
+        "profile_url": null,
+        "source_url": "https://setu.co"
+      }
+    ],
+    "sources": [
+      "https://setu.co"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Decentro",
+    "website": "https://decentro.tech",
+    "domain": "decentro.tech",
+    "sector": "Fintech / Banking APIs",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "one_line": "Full-stack API banking and financial infrastructure platform for payments, KYC, and lending.",
+    "why_interesting": "YC S20 fintech infrastructure startup backed by InfoEdge Ventures and Rapyd Ventures.",
+    "founders": [
+      {
+        "name": "Rohit Taneja",
+        "role": "Co-founder & CEO",
+        "college": "IIT Delhi",
+        "previous_companies": ["Sony", "Mypoolin", "Wibmo"],
+        "profile_url": null,
+        "source_url": "https://decentro.tech"
+      },
+      {
+        "name": "Pratik Daudkhane",
+        "role": "Co-founder",
+        "college": null,
+        "previous_companies": ["TresVista", "Hannam & Partners", "Guild Capital"],
+        "profile_url": null,
+        "source_url": "https://decentro.tech"
+      }
+    ],
+    "sources": [
+      "https://decentro.tech"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Karbon Card",
+    "website": "https://karboncard.com",
+    "domain": "karboncard.com",
+    "sector": "Fintech / Corporate Cards",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "one_line": "Corporate credit cards, expense management, and treasury workflows for Indian startups and SMBs.",
+    "why_interesting": "YC S21 neobank built by repeat operators with backing from prominent Indian fintech founders.",
+    "founders": [
+      {
+        "name": "Pei-Fu Hsieh",
+        "role": "Co-founder & CEO",
+        "college": "UC Berkeley Haas",
+        "previous_companies": ["Kleiner Perkins", "McKinsey", "Zalora"],
+        "profile_url": null,
+        "source_url": "https://karboncard.com"
+      },
+      {
+        "name": "Amit Jangir",
+        "role": "Co-founder",
+        "college": "Amrita School of Engineering",
+        "previous_companies": [],
+        "profile_url": null,
+        "source_url": "https://karboncard.com"
+      },
+      {
+        "name": "Kartik Jain",
+        "role": "Co-founder",
+        "college": "NUS",
+        "previous_companies": [],
+        "profile_url": null,
+        "source_url": "https://karboncard.com"
+      }
+    ],
+    "sources": [
+      "https://karboncard.com",
+      "https://www.ycombinator.com/companies/karbon-card"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Jar",
+    "website": "https://www.myjar.app",
+    "domain": "myjar.app",
+    "sector": "Fintech / Consumer Savings",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "one_line": "Automated micro-savings and digital gold app for young Indian consumers.",
+    "why_interesting": "High-growth consumer fintech backed by Tiger Global, Arkam Ventures, and Tribe Capital.",
+    "founders": [
+      {
+        "name": "Nishchay AG",
+        "role": "Co-founder & CEO",
+        "college": null,
+        "previous_companies": ["Bounce"],
+        "profile_url": null,
+        "source_url": "https://www.myjar.app"
+      },
+      {
+        "name": "Misbah Ashraf",
+        "role": "Co-founder & CPO",
+        "college": "Amity University",
+        "previous_companies": ["Marsplay", "Cibola"],
+        "profile_url": null,
+        "source_url": "https://www.myjar.app"
+      }
+    ],
+    "sources": [
+      "https://www.myjar.app"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Appsmith",
+    "website": "https://www.appsmith.com",
+    "domain": "appsmith.com",
+    "sector": "Developer Tools / Open Source",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "one_line": "Open-source low-code framework for developers to build internal tools and admin panels.",
+    "why_interesting": "Repeat founders (ex-GharPay, ex-Ezetap, ex-Flipkart) building one of India's most adopted open-source dev tools.",
+    "founders": [
+      {
+        "name": "Abhishek Nayak",
+        "role": "Co-founder & CEO",
+        "college": "BITS Pilani",
+        "previous_companies": ["GharPay", "Clinknow", "Ezetap", "Bicycle AI"],
+        "profile_url": null,
+        "source_url": "https://www.appsmith.com"
+      },
+      {
+        "name": "Arpit Mohan",
+        "role": "Co-founder & CTO",
+        "college": "BITS Pilani",
+        "previous_companies": ["GharPay", "Razorpay", "Ezetap", "Exotel", "Bicycle AI"],
+        "profile_url": null,
+        "source_url": "https://www.appsmith.com"
+      },
+      {
+        "name": "Nikhil Nandagopal",
+        "role": "Co-founder & CPO",
+        "college": "Amrita University",
+        "previous_companies": ["Flipkart", "Cult.fit"],
+        "profile_url": null,
+        "source_url": "https://www.appsmith.com"
+      }
+    ],
+    "sources": [
+      "https://www.appsmith.com"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Rocketlane",
+    "website": "https://www.rocketlane.com",
+    "domain": "rocketlane.com",
+    "sector": "SaaS / Customer Onboarding",
+    "stage": "Series C",
+    "city": "Chennai",
+    "one_line": "Purpose-built customer onboarding and professional services automation platform.",
+    "why_interesting": "Built by the Konotor/Freshchat founding trio with deep product-led SaaS execution.",
+    "founders": [
+      {
+        "name": "Srikrishnan Ganesan",
+        "role": "Co-founder & CEO",
+        "college": "IIM Bangalore",
+        "previous_companies": ["Konotor", "Freshworks", "Jigsee"],
+        "profile_url": null,
+        "source_url": "https://www.rocketlane.com"
+      },
+      {
+        "name": "Vignesh Girishankar",
+        "role": "Co-founder & CRO",
+        "college": null,
+        "previous_companies": ["Konotor", "Freshworks", "Zynga"],
+        "profile_url": null,
+        "source_url": "https://www.rocketlane.com"
+      },
+      {
+        "name": "Deepak Bala",
+        "role": "Co-founder & CTO",
+        "college": null,
+        "previous_companies": ["Konotor", "Freshworks", "eBay"],
+        "profile_url": null,
+        "source_url": "https://www.rocketlane.com"
+      }
+    ],
+    "sources": [
+      "https://www.rocketlane.com"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Ultrahuman",
+    "website": "https://www.ultrahuman.com",
+    "domain": "ultrahuman.com",
+    "sector": "Consumer / Health Wearables",
+    "stage": "Series C",
+    "city": "Bengaluru",
+    "one_line": "Metabolic health wearables and smart ring ecosystem (Ultrahuman Ring Air).",
+    "why_interesting": "Ex-Runnr/Zomato founders scaling global consumer hardware and health telemetry from Bengaluru.",
+    "founders": [
+      {
+        "name": "Mohit Kumar",
+        "role": "Co-founder & CEO",
+        "college": "PES University",
+        "previous_companies": ["Runnr", "Zomato", "Ola"],
+        "profile_url": null,
+        "source_url": "https://www.ultrahuman.com"
+      },
+      {
+        "name": "Vatsal Singhal",
+        "role": "Co-founder",
+        "college": "PES University",
+        "previous_companies": ["Runnr", "Zomato"],
+        "profile_url": null,
+        "source_url": "https://www.ultrahuman.com"
+      }
+    ],
+    "sources": [
+      "https://www.ultrahuman.com",
+      "https://en.wikipedia.org/wiki/Ultrahuman"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Mokobara",
+    "website": "https://mokobara.com",
+    "domain": "mokobara.com",
+    "sector": "Consumer / D2C Travel",
+    "stage": "Series C",
+    "city": "Bengaluru",
+    "one_line": "Design-first D2C luggage, backpacks, and travel gear brand.",
+    "why_interesting": "Built by ex-Urban Ladder and Flipkart operators into one of India's fastest-growing consumer brands.",
+    "founders": [
+      {
+        "name": "Sangeet Agrawal",
+        "role": "Co-founder & CEO",
+        "college": null,
+        "previous_companies": ["Urban Ladder", "Flipkart"],
+        "profile_url": null,
+        "source_url": "https://mokobara.com"
+      },
+      {
+        "name": "Navin Parwal",
+        "role": "Co-founder",
+        "college": "MICA",
+        "previous_companies": ["Urban Ladder"],
+        "profile_url": null,
+        "source_url": "https://mokobara.com"
+      }
+    ],
+    "sources": [
+      "https://mokobara.com"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Foxtale",
+    "website": "https://foxtale.in",
+    "domain": "foxtale.in",
+    "sector": "Consumer / D2C Skincare",
+    "stage": "Series B",
+    "city": "Mumbai",
+    "one_line": "Efficacy-driven D2C skincare formulations tailored for Indian skin and climate.",
+    "why_interesting": "Fast-scaling consumer brand backed by Matrix Partners India (Z47), Kae Capital, and Kose.",
+    "founders": [
+      {
+        "name": "Romita Mazumdar",
+        "role": "Founder & CEO",
+        "college": "UCLA",
+        "previous_companies": ["A91 Partners", "Bank of America Merrill Lynch"],
+        "profile_url": null,
+        "source_url": "https://foxtale.in"
+      }
+    ],
+    "sources": [
+      "https://foxtale.in"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Qure.ai",
+    "website": "https://www.qure.ai",
+    "domain": "qure.ai",
+    "sector": "HealthTech / Medical Imaging AI",
+    "stage": "Series D",
+    "city": "Mumbai",
+    "one_line": "Deep-learning radiology AI for interpreting X-rays, CT scans, and MRIs globally.",
+    "why_interesting": "Spun out of Fractal Analytics with FDA-cleared and WHO-recommended diagnostic models deployed in 90+ countries.",
+    "founders": [
+      {
+        "name": "Prashant Warier",
+        "role": "Co-founder & CEO",
+        "college": "IIT Delhi",
+        "previous_companies": ["Imagna Analytics", "Fractal Analytics", "SAP"],
+        "profile_url": null,
+        "source_url": "https://www.qure.ai"
+      },
+      {
+        "name": "Pooja Rao",
+        "role": "Co-founder",
+        "college": "Maharashtra University of Health Sciences",
+        "previous_companies": ["GenomeScan", "Fractal Analytics"],
+        "profile_url": null,
+        "source_url": "https://www.qure.ai"
+      }
+    ],
+    "sources": [
+      "https://www.qure.ai"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Niramai",
+    "website": "https://www.niramai.com",
+    "domain": "niramai.com",
+    "sector": "HealthTech / AI Diagnostics",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "one_line": "Non-invasive, radiation-free thermal AI breast cancer screening (Thermalytix).",
+    "why_interesting": "Founded by ex-HP Labs and Xerox Research lab director Dr. Geetha Manjunath.",
+    "founders": [
+      {
+        "name": "Geetha Manjunath",
+        "role": "Co-founder & CEO",
+        "college": "IISc Bangalore",
+        "previous_companies": ["Xerox India", "HP Labs", "C-DAC"],
+        "profile_url": null,
+        "source_url": "https://www.niramai.com"
+      },
+      {
+        "name": "Nidhi Mathur",
+        "role": "Co-founder",
+        "college": null,
+        "previous_companies": [],
+        "profile_url": null,
+        "source_url": "https://www.niramai.com"
+      }
+    ],
+    "sources": [
+      "https://www.niramai.com",
+      "https://en.wikipedia.org/wiki/Geetha_Manjunath"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Dozee",
+    "website": "https://www.dozee.health",
+    "domain": "dozee.health",
+    "sector": "HealthTech / Patient Monitoring",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "one_line": "Contactless remote patient monitoring and early warning system for hospital beds.",
+    "why_interesting": "IIT Bombay and IIT Indore engineers applying micro-vibration sensing from race cars to hospital patient care.",
+    "founders": [
+      {
+        "name": "Mudit Dandwate",
+        "role": "Co-founder & CEO",
+        "college": "IIT Bombay",
+        "previous_companies": ["Altair Technologies"],
+        "profile_url": null,
+        "source_url": "https://www.dozee.health"
+      },
+      {
+        "name": "Gaurav Parchani",
+        "role": "Co-founder & CTO",
+        "college": "IIT Indore",
+        "previous_companies": ["Altair Technologies"],
+        "profile_url": null,
+        "source_url": "https://www.dozee.health"
+      }
+    ],
+    "sources": [
+      "https://www.dozee.health"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Battery Smart",
+    "website": "https://www.batterysmart.in",
+    "domain": "batterysmart.in",
+    "sector": "Climate / EV Battery Swapping",
+    "stage": "Series B",
+    "city": "Gurugram",
+    "one_line": "Battery-as-a-service swapping network for electric two- and three-wheelers across India.",
+    "why_interesting": "IIT Kanpur founders operating one of India's largest EV battery-swapping networks with LeapFrog and Blume backing.",
+    "founders": [
+      {
+        "name": "Pulkit Khurana",
+        "role": "Co-founder & CEO",
+        "college": "IIT Kanpur",
+        "previous_companies": ["Shuttl"],
+        "profile_url": null,
+        "source_url": "https://www.batterysmart.in"
+      },
+      {
+        "name": "Siddharth Sikka",
+        "role": "Co-founder",
+        "college": "IIT Kanpur",
+        "previous_companies": [],
+        "profile_url": null,
+        "source_url": "https://www.batterysmart.in"
+      }
+    ],
+    "sources": [
+      "https://www.batterysmart.in"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Log9 Materials",
+    "website": "https://www.log9materials.com",
+    "domain": "log9materials.com",
+    "sector": "Climate / EV Battery Tech",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "one_line": "Fast-charging LTO and LFP battery packs and cell-to-pack engineering for tropical EVs.",
+    "why_interesting": "Spun out of IIT Roorkee's TIDES incubator with Amara Raja and Peak XV backing.",
+    "founders": [
+      {
+        "name": "Akshay Singhal",
+        "role": "Founder & CEO",
+        "college": "IIT Roorkee",
+        "previous_companies": [],
+        "profile_url": null,
+        "source_url": "https://www.log9materials.com"
+      },
+      {
+        "name": "Kartik Hajela",
+        "role": "Co-founder",
+        "college": "IIT Roorkee",
+        "previous_companies": [],
+        "profile_url": null,
+        "source_url": "https://www.log9materials.com"
+      }
+    ],
+    "sources": [
+      "https://www.log9materials.com"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Varaha",
+    "website": "https://www.varaha.earth",
+    "domain": "varaha.earth",
+    "sector": "Climate / Carbon Removal",
+    "stage": "Series B",
+    "city": "Gurugram",
+    "one_line": "Science-backed carbon removal and regenerative agriculture MRV platform across South Asia.",
+    "why_interesting": "Combines remote sensing, soil science, and climate finance with WestBridge and RTP Global backing.",
+    "founders": [
+      {
+        "name": "Madhur Jain",
+        "role": "Co-founder & CEO",
+        "college": "IIM Ahmedabad",
+        "previous_companies": ["Indigo Ag", "Precision Development"],
+        "profile_url": null,
+        "source_url": "https://www.varaha.earth"
+      },
+      {
+        "name": "Ankita Garg",
+        "role": "Co-founder & COO",
+        "college": "IIM Ahmedabad",
+        "previous_companies": ["Bayer", "Monsanto", "Genentech"],
+        "profile_url": null,
+        "source_url": "https://www.varaha.earth"
+      }
+    ],
+    "sources": [
+      "https://www.varaha.earth"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Toddle",
+    "website": "https://www.toddleapp.com",
+    "domain": "toddleapp.com",
+    "sector": "EdTech / K-12 SaaS",
+    "stage": "Series A",
+    "city": "Bengaluru",
+    "one_line": "AI-powered curriculum planning, assessment, and collaboration platform for K-12 schools globally.",
+    "why_interesting": "Used by international IB/Cambridge schools worldwide; built by ex-McKinsey and Stanford/IITK founders.",
+    "founders": [
+      {
+        "name": "Deepanshu Arora",
+        "role": "Co-founder & CEO",
+        "college": "IIT Kanpur",
+        "previous_companies": ["McKinsey & Company", "WonderBoxx", "Toddler's Den"],
+        "profile_url": null,
+        "source_url": "https://www.toddleapp.com"
+      },
+      {
+        "name": "Parita Parekh",
+        "role": "Co-founder & Head of Learning",
+        "college": "Stanford University",
+        "previous_companies": ["WonderBoxx", "Toddler's Den"],
+        "profile_url": null,
+        "source_url": "https://www.toddleapp.com"
+      }
+    ],
+    "sources": [
+      "https://www.toddleapp.com"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Scaler",
+    "website": "https://www.scaler.com",
+    "domain": "scaler.com",
+    "sector": "EdTech / Tech Upskilling",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "one_line": "Outcome-focused tech upskilling and computer science academy built on InterviewBit.",
+    "why_interesting": "Founded by IIIT Hyderabad alumni (ex-Facebook and ex-Fab.com) training tens of thousands of engineers.",
+    "founders": [
+      {
+        "name": "Anshuman Singh",
+        "role": "Co-founder",
+        "college": "IIIT Hyderabad",
+        "previous_companies": ["Facebook", "InterviewBit"],
+        "profile_url": null,
+        "source_url": "https://www.scaler.com"
+      },
+      {
+        "name": "Abhimanyu Saxena",
+        "role": "Co-founder",
+        "college": "IIIT Hyderabad",
+        "previous_companies": ["Fab.com", "InterviewBit"],
+        "profile_url": null,
+        "source_url": "https://www.scaler.com"
+      }
+    ],
+    "sources": [
+      "https://www.scaler.com"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Seekho",
+    "website": "https://seekho.in",
+    "domain": "seekho.in",
+    "sector": "EdTech / Short-Form Learning",
+    "stage": "Series B",
+    "city": "Bengaluru",
+    "one_line": "Short-form vernacular edutainment and practical skill-learning app for Bharat.",
+    "why_interesting": "Ex-Kuku FM founding trio backed by Bessemer, Lightspeed, and Elevation Capital.",
+    "founders": [
+      {
+        "name": "Rohit Choudhary",
+        "role": "Co-founder & CEO",
+        "college": "IIT Kanpur",
+        "previous_companies": ["Kuku FM"],
+        "profile_url": null,
+        "source_url": "https://seekho.in"
+      },
+      {
+        "name": "Keertay Agarwal",
+        "role": "Co-founder & COO",
+        "college": null,
+        "previous_companies": ["Kuku FM"],
+        "profile_url": null,
+        "source_url": "https://seekho.in"
+      },
+      {
+        "name": "Yash Banwani",
+        "role": "Co-founder & CTO",
+        "college": "IIT Kanpur",
+        "previous_companies": ["Kuku FM"],
+        "profile_url": null,
+        "source_url": "https://seekho.in"
+      }
+    ],
+    "sources": [
+      "https://seekho.in"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "ideaForge",
+    "website": "https://www.ideaforgetech.com",
+    "domain": "ideaforgetech.com",
+    "sector": "DeepTech / Drones",
+    "stage": "Public (NSE/BSE)",
+    "city": "Mumbai",
+    "one_line": "Vertically integrated autonomous VTOL drones for defense, security, and industrial mapping.",
+    "why_interesting": "Incubated at SINE IIT Bombay; one of India's first deep-tech hardware startups to go public.",
+    "founders": [
+      {
+        "name": "Ankit Mehta",
+        "role": "Co-founder & CEO",
+        "college": "IIT Bombay",
+        "previous_companies": [],
+        "profile_url": null,
+        "source_url": "https://www.ideaforgetech.com"
+      },
+      {
+        "name": "Rahul Singh",
+        "role": "Co-founder & VP Engineering",
+        "college": "IIT Bombay",
+        "previous_companies": [],
+        "profile_url": null,
+        "source_url": "https://www.ideaforgetech.com"
+      },
+      {
+        "name": "Ashish Bhat",
+        "role": "Co-founder & VP R&D",
+        "college": "IIT Bombay",
+        "previous_companies": [],
+        "profile_url": null,
+        "source_url": "https://www.ideaforgetech.com"
+      }
+    ],
+    "sources": [
+      "https://www.ideaforgetech.com"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Unbox Robotics",
+    "website": "https://www.unboxrobotics.com",
+    "domain": "unboxrobotics.com",
+    "sector": "DeepTech / Warehouse Robotics",
+    "stage": "Series B",
+    "city": "Pune",
+    "one_line": "Swarm robotics and vertical parcel-sorting automation systems for logistics warehouses.",
+    "why_interesting": "Founded through Entrepreneur First by Flipkart's first robotics sorting engineer and an autonomous robotics specialist.",
+    "founders": [
+      {
+        "name": "Pramod Ghadge",
+        "role": "Co-founder & CEO",
+        "college": "NUS",
+        "previous_companies": ["Flipkart"],
+        "profile_url": null,
+        "source_url": "https://www.unboxrobotics.com"
+      },
+      {
+        "name": "Shahid Memon",
+        "role": "Co-founder & CTO",
+        "college": "University of York",
+        "previous_companies": [],
+        "profile_url": null,
+        "source_url": "https://www.unboxrobotics.com"
+      }
+    ],
+    "sources": [
+      "https://www.unboxrobotics.com"
+    ],
+    "last_verified_at": "2026-12-06"
+  },
+  {
+    "company": "Bellatrix Aerospace",
+    "website": "https://bellatrix.aero",
+    "domain": "bellatrix.aero",
+    "sector": "DeepTech / Space Propulsion",
+    "stage": "Pre-Series B",
+    "city": "Bengaluru",
+    "one_line": "Green satellite propulsion systems, Hall-effect thrusters, and orbital transfer vehicles.",
+    "why_interesting": "Incubated at IISc Bengaluru and backed by BASF Venture Capital, Inflexor, and Cactus Partners.",
+    "founders": [
+      {
+        "name": "Rohan Ganapathy",
+        "role": "Co-founder & CEO",
+        "college": "Anna University",
+        "previous_companies": [],
+        "profile_url": null,
+        "source_url": "https://bellatrix.aero"
+      },
+      {
+        "name": "Yashas Karanam",
+        "role": "Co-founder & COO",
+        "college": "SJCE Mysuru",
+        "previous_companies": [],
+        "profile_url": null,
+        "source_url": "https://bellatrix.aero"
+      }
+    ],
+    "sources": [
+      "https://bellatrix.aero"
+    ],
+    "last_verified_at": "2026-12-06"
+  }
+]
